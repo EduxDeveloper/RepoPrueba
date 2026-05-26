@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Importar estilos por defecto de React Toastify */
+@import 'react-toastify/dist/ReactToastify.css';
+
+/* Ajustes y utilidades globales de diseño premium */
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased;
+  }
+}
+
+/* Scrollbars modernos de estilo industrial */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300 transition-colors duration-200;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
+
+/* Efectos de Glassmorphism sutil para Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-dark {
+  background: rgba(15, 76, 129, 0.05);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(15, 76, 129, 0.1);
+}
+
+/* Animaciones sutiles para transiciones */
+.hover-scale {
+  @apply transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md;
+}
